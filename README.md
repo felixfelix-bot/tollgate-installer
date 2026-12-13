@@ -40,7 +40,10 @@ routers on your LAN and deploys the tollgate-wrt backend over SSH.
      ssh root@192.168.1.1 'cat > /tmp/sysupgrade.bin && sysupgrade -n /tmp/sysupgrade.bin'
    ```
    See [OpenWrt firmware downloads](https://downloads.openwrt.org/releases/25.12.5/targets/mediatek/filogic/)
-   for other devices.
+   for other devices. Prebuilt TollGate firmware and package bundles are indexed at
+   [releases.orangesync.tech](https://releases.orangesync.tech); the older
+   [releases.tollgate.me](https://releases.tollgate.me) still serves a stale
+   2026-07-01 build.
 
 2. **Set a root password:**
    ```sh

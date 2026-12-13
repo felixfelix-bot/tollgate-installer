@@ -58,6 +58,10 @@ VER=$(printf '%s' "$TAG" | sed -e 's/^v//' -e 's/-/_/g'); echo "TAG=$TAG VER=$VE
 `jq` alternative: `... | jq -r 'max_by(.published_at).tag_name'`. Use `$TAG`/`$VER`
 everywhere below — never paste a stale tag.
 
+Browsable index of the same releases: [releases.orangesync.tech](https://releases.orangesync.tech)
+(current bundle). [releases.tollgate.me](https://releases.tollgate.me) still serves the
+stale 2026-07-01 build — it is not a source for the release under test.
+
 Release assets are named per **`(arch, target)`**
 (`tollgate-wrt_${VER}_${ARCH}-${TARGET}.${EXT}`), not per arch alone. The wizard
 resolves both on the router; an arch-only name 404s.
